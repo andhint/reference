@@ -85,4 +85,15 @@ my_dict.pop('b') # supplying a key is required
 del my_dict['b']
 ```
 
+# Default Dicts
+```
+from collections import defaultdict
+
+# like a dict, but missing keys get a default value instead of raising KeyError
+counts = defaultdict(int) # int() -> 0, list() -> [], set() -> set()
+for c in 'banana':
+    counts[c] += 1 # no need to check if key exists first
+# counts = {'b': 1, 'a': 3, 'n': 2}
+```
+
 
