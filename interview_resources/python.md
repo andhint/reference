@@ -67,6 +67,30 @@ my_list.append(3) = [1, 2, 3]
 ```
 
 # Booleans
+```
+True, False # capitalized, bool is a subclass of int
+
+True and False = False # logical and
+True or False = True # logical or
+not True = False # logical not
+
+# truthy/falsy: any value acts as True/False in an if, and, or, not
+bool(0) = False # falsy: 0, 0.0, '', [], (), {}, set(), None
+bool('a') = True # everything else is truthy
+True + True = 2 # True == 1, False == 0
+sum([True, False, True]) = 2 # count True values
+
+1 == 1.0 = True # == compares values
+[] is [] = False # is compares identity
+x is None # preferred way to check for None
+
+0 or 'default' = 'default' # or returns first truthy value (or last value)
+0 and 'a' = 0 # and returns first falsy value (or last value)
+1 < 2 < 3 = True # comparisons can be chained
+
+any([False, True]) = True # True if any element is truthy
+all([True, False]) = False # True if all elements are truthy
+```
 
 # Tuples
 ```
