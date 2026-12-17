@@ -69,6 +69,36 @@ my_list.append(3) = [1, 2, 3]
 # Booleans
 
 # Tuples
+```
+my_tuple = (1, 2, 'a') # tuples are immutable, ordered sequences
+single = (1,) # single element tuple needs trailing comma, (1) is just an int
+empty = () # empty tuple
+tuple([1, 2, 3]) = (1, 2, 3) # convert list to tuple
+
+(0, 1, 'a')[0] = 0 # get first element
+(0, 1, 'a')[-1] = 'a' # get last element
+(0, 1, 2, 3, 4)[1:3] = (1, 2) # slicing works like lists and returns a tuple
+(0, 1, 2, 3, 4)[::-1] = (4, 3, 2, 1, 0) # reverse tuple
+
+len((1, 2, 3)) = 3 # length of tuple
+(1, 2) + (3, 4) = (1, 2, 3, 4) # concatenate tuples
+(1, 2) * 2 = (1, 2, 1, 2) # multiply tuple
+3 in (1, 2, 3) = True # membership check
+(1, 2, 2, 3).count(2) = 2 # count occurrences of 2
+(1, 2, 3).index(3) = 2 # find index where 3 occurs
+
+# unpacking
+a, b = (1, 2) # a = 1, b = 2
+first, *rest = (1, 2, 3) # first = 1, rest = [2, 3]
+a, b = b, a # swap values using tuple packing/unpacking
+
+# immutability
+my_tuple[0] = 5 # raises TypeError, tuples can't be modified
+my_tuple.pop() # raises AttributeError, no pop/append/remove on tuples (convert to list first)
+list((1, 2, 3)) = [1, 2, 3] # convert tuple to list to modify it
+(1, 2) < (1, 3) = True # tuples compare element by element
+{(0, 0): 'origin'} # tuples are hashable so they can be dict keys (lists can't)
+```
 
 # Dictionaries
 ```
